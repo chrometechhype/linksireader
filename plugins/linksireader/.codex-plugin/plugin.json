@@ -1,0 +1,18 @@
+{
+  "name": "linksireader",
+  "version": "1.0.0",
+  "description": "LinkSiReader is a browser-aware plugin for opening links, reading pages, and completing safe on-page actions.",
+  "author": {
+    "name": "ChromeTechHype"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "LinkSiReader",
+    "shortDescription": "Open links, inspect pages, and complete form workflows.",
+    "longDescription": "LinkSiReader helps Codex open a provided URL, inspect the page, interact with buttons and forms, and follow the user's instructions with care. It is designed for page inspection, guided form filling, and safe login flows.",
+    "developerName": "ChromeTechHype",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "When the user gives a link, open it, read the page, identify forms and buttons, and do what the user asks on that page. For logins, use only credentials the user provides. Ask before any destructive or irreversible action, and do not guess credentials or bypass access controls."
+  }
+}
